@@ -1,0 +1,8 @@
+# LeafGuard Frontend - Environment Variables
+# Rename this file to .env and fill in your values
+
+# Local development (default)
+REACT_APP_API_URL=http://127.0.0.1:5000/api
+
+# After deploying backend to Render.com, change to:
+# REACT_APP_API_URL=https://your-leafguard-backend.onrender.com/api

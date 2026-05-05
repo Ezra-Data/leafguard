@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+*.env
+
+# Large ML files - too big for GitHub
+*.h5
+ml_training/dataset/
+
+# Database
+*.db
+instance/
+
+# Node
+node_modules/
+frontend/build/
+
+# Environment
+.env

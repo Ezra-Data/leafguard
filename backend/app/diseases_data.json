@@ -1,0 +1,102 @@
+{
+  "Tomato__Early_blight": {
+    "name_en": "Tomato Early Blight",
+    "name_sw": "Ugonjwa wa Mapema wa Nyanya",
+    "description_en": "Brown circular spots with yellow rings on lower leaves",
+    "description_sw": "Madoa ya mviringo ya kahawia na pete za njano kwenye majani ya chini",
+    "treatment_en": "Apply copper-based fungicide (Copper Oxychloride). Remove and destroy infected leaves. Avoid overhead watering.",
+    "treatment_sw": "Tumia dawa ya kuvu yenye shaba (Copper Oxychloride). Ondoa na uharibu majani yaliyoathirika. Epuka kumwagilia juu.",
+    "organic_en": "Spray neem oil (5ml per liter) every 7 days. Use baking soda solution (1 tsp per liter).",
+    "organic_sw": "Nyunyiza mafuta ya mwarobaini (5ml kwa lita) kila siku 7. Tumia suluhisho la soda ya mkate."
+  },
+  "Tomato__healthy": {
+    "name_en": "Healthy Tomato",
+    "name_sw": "Nyanya Yenye Afya",
+    "description_en": "Your tomato plant appears healthy. Continue good farming practices.",
+    "description_sw": "Mmea wako wa nyanya unaonekana kuwa na afya. Endelea na mazoea mazuri ya kilimo.",
+    "treatment_en": "No treatment needed. Maintain proper watering and fertilization schedule.",
+    "treatment_sw": "Hakuna matibabu yanayohitajika. Dumisha ratiba nzuri ya umwagiliaji na mbolea.",
+    "organic_en": "Continue composting and crop rotation for prevention.",
+    "organic_sw": "Endelea na mboji na mzunguko wa mazao kwa kuzuia magonjwa."
+  },
+  "Tomato__Bacterial_spot": {
+    "name_en": "Tomato Bacterial Spot",
+    "name_sw": "Ugonjwa wa Bakteria wa Nyanya",
+    "description_en": "Small water-soaked lesions that turn brown/black on leaves and fruit",
+    "description_sw": "Vidonda vidogo vilivyoloweka maji vinavyogeuka kahawia/nyeusi kwenye majani na matunda",
+    "treatment_en": "Apply copper bactericide. Use certified disease-free seeds. Rotate crops annually.",
+    "treatment_sw": "Tumia dawa ya bakteria yenye shaba. Tumia mbegu zilizo na uhakika. Zungusha mazao kila mwaka.",
+    "organic_en": "Remove infected plant parts. Avoid working in wet conditions to prevent spread.",
+    "organic_sw": "Ondoa sehemu za mmea zilizoathirika. Epuka kufanya kazi katika hali ya mvua."
+  },
+  "Tomato__Late_blight": {
+    "name_en": "Tomato Late Blight",
+    "name_sw": "Ugonjwa wa Marehemu wa Nyanya",
+    "description_en": "Dark water-soaked lesions on leaves, white mold on undersides",
+    "description_sw": "Vidonda vya giza vilivyoloweka maji kwenye majani, ukungu mzungu chini",
+    "treatment_en": "Apply Mancozeb or Metalaxyl fungicide immediately. Destroy infected plants.",
+    "treatment_sw": "Tumia dawa ya kuvu ya Mancozeb au Metalaxyl mara moja. Haribu mimea iliyoathirika.",
+    "organic_en": "Copper-based sprays can slow spread. Remove and burn infected plants immediately.",
+    "organic_sw": "Dawa za shaba zinaweza kupunguza kuenea. Ondoa na kuchoma mimea iliyoathirika mara moja."
+  },
+  "Potato__Early_blight": {
+    "name_en": "Potato Early Blight",
+    "name_sw": "Ugonjwa wa Mapema wa Viazi",
+    "description_en": "Dark brown spots with concentric rings, target-board pattern on leaves",
+    "description_sw": "Madoa ya kahawia nyeusi yenye mipindo ya duara, mfano wa bao la shabaha kwenye majani",
+    "treatment_en": "Apply Chlorothalonil or Mancozeb. Ensure proper plant spacing for airflow.",
+    "treatment_sw": "Tumia Chlorothalonil au Mancozeb. Hakikisha nafasi nzuri ya mmea kwa mtiririko wa hewa.",
+    "organic_en": "Neem oil spray, remove lower infected leaves, mulch to reduce soil splash.",
+    "organic_sw": "Nyunyiza mafuta ya mwarobaini, ondoa majani ya chini yaliyoathirika, weka matandazo."
+  },
+  "Potato__Late_blight": {
+    "name_en": "Potato Late Blight",
+    "name_sw": "Ugonjwa wa Marehemu wa Viazi",
+    "description_en": "Rapidly spreading water-soaked spots, white fungal growth underneath",
+    "description_sw": "Madoa yanayoenea haraka yaliyoloweka maji, ukuaji wa ukungu mzungu chini",
+    "treatment_en": "Apply Metalaxyl+Mancozeb urgently. Destroy infected plants to prevent tuber rot.",
+    "treatment_sw": "Tumia Metalaxyl+Mancozeb haraka. Haribu mimea iliyoathirika kuzuia kuoza kwa viazi.",
+    "organic_en": "Copper hydroxide spray every 5-7 days during wet weather.",
+    "organic_sw": "Nyunyiza hidroksidi ya shaba kila siku 5-7 wakati wa mvua."
+  },
+  "Potato__healthy": {
+    "name_en": "Healthy Potato",
+    "name_sw": "Kiazi Chenye Afya",
+    "description_en": "Your potato plant is healthy. Great farming!",
+    "description_sw": "Mmea wako wa kiazi una afya. Kilimo kizuri!",
+    "treatment_en": "No treatment needed. Continue proper care.",
+    "treatment_sw": "Hakuna matibabu yanayohitajika. Endelea na utunzaji mzuri.",
+    "organic_en": "Regular monitoring and crop rotation recommended.",
+    "organic_sw": "Ufuatiliaji wa kawaida na mzunguko wa mazao unapendekezwa."
+  },
+  "Grape__Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "name_en": "Grape Leaf Blight",
+    "name_sw": "Ugonjwa wa Majani ya Zabibu",
+    "description_en": "Brown or black spots on leaves, causes premature defoliation",
+    "description_sw": "Madoa ya kahawia au meusi kwenye majani, husababisha kuanguka mapema kwa majani",
+    "treatment_en": "Apply copper-based fungicide. Remove infected leaves. Improve air circulation.",
+    "treatment_sw": "Tumia dawa ya kuvu yenye shaba. Ondoa majani yaliyoathirika. Boresha mzunguko wa hewa.",
+    "organic_en": "Neem oil spray every 7-10 days. Remove fallen leaves from around plants.",
+    "organic_sw": "Nyunyiza mafuta ya mwarobaini kila siku 7-10. Ondoa majani yaliyoanguka karibu na mimea."
+  },
+  "Corn_(maize)__Common_rust_": {
+    "name_en": "Corn Common Rust",
+    "name_sw": "Kutu ya Kawaida ya Mahindi",
+    "description_en": "Small, powdery orange-brown pustules on both leaf surfaces",
+    "description_sw": "Vivimbe vidogo vya unga vya rangi ya machungwa-kahawia kwenye uso wa majani",
+    "treatment_en": "Apply Propiconazole or Mancozeb fungicide at first sign. Plant resistant varieties.",
+    "treatment_sw": "Tumia dawa ya kuvu ya Propiconazole au Mancozeb kwenye dalili ya kwanza. Panda aina zinazostahimili.",
+    "organic_en": "Sulfur-based fungicide spray. Ensure proper plant spacing.",
+    "organic_sw": "Nyunyiza dawa ya kuvu yenye sulfuri. Hakikisha nafasi nzuri ya mmea."
+  },
+  "Apple__Apple_scab": {
+    "name_en": "Apple Scab",
+    "name_sw": "Ukurutu wa Tofaa",
+    "description_en": "Olive-green to black velvety spots on leaves and fruit",
+    "description_sw": "Madoa ya rangi ya zeituni-kijani hadi nyeusi kwenye majani na matunda",
+    "treatment_en": "Apply Captan or Myclobutanil fungicide. Prune for better airflow.",
+    "treatment_sw": "Tumia dawa ya kuvu ya Captan au Myclobutanil. Kata matawi kwa mtiririko bora wa hewa.",
+    "organic_en": "Sulfur or copper sprays preventively. Rake and dispose of fallen leaves.",
+    "organic_sw": "Nyunyiza sulfuri au shaba kwa kuzuia. Kora na kutupa majani yaliyoanguka."
+  }
+}
